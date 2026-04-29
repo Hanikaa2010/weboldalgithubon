@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Weboldal publikálása GitHub-on</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Weboldal publikálása GitHub-on</h1>
+        <p>Egyszerű útmutató GitHub Pages használatához.</p>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>Mi az a GitHub Pages?</h2>
+            <p>
+                A GitHub Pages egy ingyenes szolgáltatás, amellyel statikus weboldalakat 
+                (HTML, CSS, JavaScript) tudsz közvetlenül egy GitHub repóból publikálni.
+            </p>
+        </section>
+
+        <section id="steps">
+            <h2>Lépések a publikáláshoz</h2>
+
+            <h3>1. GitHub fiók létrehozása</h3>
+            <p>
+                Ha még nincs GitHub fiókod, regisztrálj a github.com oldalon. 
+                Erre lesz szükséged a repó létrehozásához és a weboldal publikálásához.
+            </p>
+
+            <h3>2. Új repository létrehozása</h3>
+            <ul>
+                <li>Jelentkezz be GitHub-ra.</li>
+                <li>Kattints a <strong>New</strong> (új) repository gombra.</li>
+                <li>Adj nevet a repónak (pl. <code>my-website</code>).</li>
+                <li>Válaszd ki, hogy public legyen.</li>
+                <li>Kattints a <strong>Create repository</strong> gombra.</li>
+            </ul>
+
+            <h3>3. Fájlok feltöltése</h3>
+            <p>
+                Hozd létre a saját gépeden az <code>index.html</code> és <code>style.css</code> fájlokat 
+                (például az itt látható kóddal), majd:
+            </p>
+            <ul>
+                <li>Nyisd meg a repót GitHub-on.</li>
+                <li>Kattints az <strong>Add file → Upload files</strong> gombra.</li>
+                <li>Húzd be a fájlokat, majd <strong>Commit changes</strong>.</li>
+            </ul>
+
+            <h3>4. GitHub Pages bekapcsolása</h3>
+            <ul>
+                <li>Nyisd meg a repó <strong>Settings</strong> menüjét.</li>
+                <li>Keresd meg a <strong>Pages</strong> részt.</li>
+                <li>Válaszd ki a publikálandó branch-et (általában <code>main</code>), 
+                    és a gyökér mappát (<code>/root</code>).</li>
+                <li>Kattints a <strong>Save</strong> gombra.</li>
+            </ul>
+            <p>
+                Néhány perc múlva megjelenik egy URL, ahol a weboldalad elérhető lesz, 
+                például: <code>https://felhasznalonev.github.io/my-website/</code>.
+            </p>
+        </section>
+
+        <section id="tips">
+            <h2>Tippek</h2>
+            <ul>
+                <li><strong>Struktúra:</strong> tartsd a fő fájlt <code>index.html</code> néven.</li>
+                <li><strong>Stílus:</strong> használd a külön <code>style.css</code> fájlt a kinézethez.</li>
+                <li><strong>Frissítés:</strong> minden új commit után a weboldal automatikusan frissül.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Készítette: Én – gyakorló GitHub Pages felhasználó.</p>
+    </footer>
+</body>
+</html>
